@@ -1,0 +1,11 @@
+diff -Nuar a/configure.ac b/configure.ac
+--- a/configure.ac	2025-10-15 13:32:17.216012464 +0800
++++ b/configure.ac	2025-10-15 13:32:48.457587423 +0800
+@@ -48,6 +48,7 @@
+ AC_CHECK_FUNCS(wcsdup)
+ AC_CHECK_FUNCS(strndup)
+ 
++AC_SEARCH_LIBS(sin, m)
+ # Checks for libraries.
+ 
+ AC_PATH_X

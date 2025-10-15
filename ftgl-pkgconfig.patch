@@ -1,0 +1,12 @@
+diff -Nuar a/ftgl.pc.in b/ftgl.pc.in
+--- a/ftgl.pc.in	2025-10-15 13:29:40.938361052 +0800
++++ b/ftgl.pc.in	2025-10-15 13:30:19.963159212 +0800
+@@ -5,7 +5,7 @@
+ 
+ Name: @PACKAGE_NAME@
+ Description: OpenGL frontend to Freetype 2
+-Version: @PACKAGE_VERSION@
++Version: @LT_VERSION@
+ Libs: -L${libdir} -lftgl
+ Requires.private: freetype2
+ Libs.private: @GL_LIBS@ -lm
